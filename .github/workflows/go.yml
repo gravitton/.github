@@ -63,6 +63,8 @@ jobs:
 
       - name: Fused multiply-add
         if: matrix.os == 'ubuntu-latest'
+        env:
+          GOCACHE: ${{ runner.temp }}/fused-cache
         run: |
           module=$(go list -m)
           for pkg in $(go list ./...); do
@@ -81,6 +83,7 @@ jobs:
           done | sort -u | while IFS=: read -r file line; do
             printf '%s: %s\n' "$file" "$(sed -n "${line}p" "$file" | sed 's/^[[:space:]]*//')"
           done | LC_ALL=C sort -u > "$RUNNER_TEMP/fused.txt"
+          go clean -cache
           expected=.github/fused.txt
           [ -f "$expected" ] || expected=/dev/null
           diff -u "$expected" "$RUNNER_TEMP/fused.txt"
