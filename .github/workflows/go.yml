@@ -73,7 +73,7 @@ jobs:
               GOARCH=$1 GOAMD64=$2 go test -c -o /dev/null -gcflags=-S "$pkg" 2>&1 \
                 | awk -v m="$module" -v root="$PWD/" '
                     / STEXT / { fn = $1 }
-                    /[ \t](FN?M(ADD|SUB)[DS]|VFN?M(ADD|SUB)[0-9]+S[DS])[ \t]/ && index(fn, m) == 1 && fn !~ /\.(Test|Benchmark|Example|Fuzz)/ {
+                    /[ \t](FN?M(ADD|SUB)[DS]|VFN?M(ADD|SUB)[0-9]+S[DS])[ \t]/ && index(fn, m) == 1 && (tail = substr(fn, length(m) + 1)) ~ /^(\/[^.]*)?\./ && tail !~ /^[^.]*_test\./ && fn !~ /\.(Test|Benchmark|Example|Fuzz)/ {
                       if (match($0, /\([^()]+\.go:[0-9]+\)/)) {
                         loc = substr($0, RSTART + 1, RLENGTH - 2)
                         if (index(loc, root) == 1 && loc !~ /_test\.go:/) print substr(loc, length(root) + 1)
