@@ -20,18 +20,18 @@ Go libraries for game development
 
 </div>
 
-Generic, allocation-conscious and tested to 100% coverage, with results that stay bit-identical
-across amd64 and arm64.
+Generic, allocation-conscious and tested to 100% coverage, with cross-platform deterministic
+results, bit-identical across amd64 and arm64.
 
 ## Libraries
 
 One map of walls, rough ground, a scout and a goal, drawn by each library in turn: as shapes,
 as hexes, as grids of every layout and as the cells of a spatial hash. Geometry is the base:
-hexagon and spatial build on it alone, and grid on it, hexagon and container.
+hexagon, spatial and container build on it alone, and grid on it, hexagon and container.
 
 ### [geometry](https://github.com/gravitton/geometry)
 
-Immutable 2D geometry: points, vectors and shapes with their tests, casts and constructions.
+Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.
 
 <p align="center">
 <a href="https://github.com/gravitton/geometry">
@@ -45,7 +45,7 @@ Immutable 2D geometry: points, vectors and shapes with their tests, casts and co
 
 ### [hexagon](https://github.com/gravitton/hexagon)
 
-Hexagonal grid math: coordinates, rings, lines, line of sight and field of view.
+Hexagonal grid math: coordinates, ranges, lines and field of view.
 
 <p align="center">
 <a href="https://github.com/gravitton/hexagon">
@@ -59,8 +59,7 @@ Hexagonal grid math: coordinates, rings, lines, line of sight and field of view.
 
 ### [grid](https://github.com/gravitton/grid)
 
-2D grids with rectangular, isometric and hexagonal layouts, range and sight queries, and
-pathfinding, on geometry, hexagon and container.
+Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
 
 <p align="center">
 <a href="https://github.com/gravitton/grid">
@@ -74,8 +73,8 @@ pathfinding, on geometry, hexagon and container.
 
 ### [spatial](https://github.com/gravitton/spatial)
 
-Broad-phase spatial indexes: a spatial hash with box, point and cast queries and touching pairs, on
-geometry.
+Generic broad-phase spatial indexes: spatial hashes, flat or wrapped, with box, point and cast
+queries and touching pairs.
 
 <p align="center">
 <a href="https://github.com/gravitton/spatial">
@@ -89,9 +88,9 @@ geometry.
 
 ### Supporting libraries
 
-- [container](https://github.com/gravitton/container): generic containers, a table of values per index and an immutable sorted set, on geometry.
-- [assert](https://github.com/gravitton/assert): lightweight test assertions.
-- [errors](https://github.com/gravitton/errors): a drop-in superset of `errors` with fields, stack traces and multi-errors.
+- [container](https://github.com/gravitton/container): generic containers the standard library leaves out.
+- [assert](https://github.com/gravitton/assert): generic, strict test assertions with readable failures.
+- [errors](https://github.com/gravitton/errors): a drop-in superset of the standard errors: fields, causes, stack traces and a concurrent-safe multi-error.
 
 ## Blog
 
