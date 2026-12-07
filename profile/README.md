@@ -102,6 +102,7 @@ the numbers behind it.
 - [Closed boundaries within a tolerance in a Go geometry library](https://gravitton.github.io/blog/posts/closed-boundaries/)
 - [Fused multiply-add in Go: the same float bits on amd64 and arm64](https://gravitton.github.io/blog/posts/fused-multiply-add/)
 - [2D collision detection in Go: contacts, sweeps and raycasts](https://gravitton.github.io/blog/posts/collisions/)
+- [A spatial hash for broad-phase collision in Go](https://gravitton.github.io/blog/posts/spatial-hash/)
 
 ## Contributing
 
