@@ -53,6 +53,10 @@ jobs:
           ENVIRONMENT: ${{ inputs.environment }}
         run: printf '%s\n' "$ENVIRONMENT" >> "$GITHUB_ENV"
 
+      - name: Sound
+        run: |
+          if command -v pulseaudio > /dev/null; then pulseaudio --start --exit-idle-time=-1; fi
+
       - name: Install tools
         run: |
           go install honnef.co/go/tools/cmd/staticcheck@latest
