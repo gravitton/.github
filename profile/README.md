@@ -26,8 +26,9 @@ results, bit-identical across amd64 and arm64.
 ## Libraries
 
 One map of walls, rough ground, a scout and a goal, drawn by each library in turn: as shapes,
-as hexes, as grids of every layout and as the cells of a spatial hash. Geometry is the base:
-hexagon, spatial and container build on it alone, and grid on it, hexagon and container.
+as hexes, as grids of every layout, as the cells of a spatial hash and as the entities of a
+world. Geometry is the base: hexagon, spatial and container build on it alone, and grid on it,
+hexagon and container; ecs builds on nothing.
 
 ### [geometry](https://github.com/gravitton/geometry)
 
@@ -82,6 +83,21 @@ queries and touching pairs.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
   <img alt="The map over the cells of a spatial hash: the keys QueryBox returns for the scout's view of radius 6, the keys QuerySegment returns for the line to the goal, and the pairs of keys that touch" src="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
+</picture>
+</a>
+</p>
+
+### [ecs](https://github.com/gravitton/ecs)
+
+Archetype entity component system: typed component columns, queries, relationships, batches and
+snapshots.
+
+<p align="center">
+<a href="https://github.com/gravitton/ecs">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
+  <img alt="The tiles of a map as entities, each with its cell: every tile coloured by the table Tables yields it in, the walls a query With wall returns, and the walls holding a pair of near and the scout, those within six cells of it" src="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
 </picture>
 </a>
 </p>
