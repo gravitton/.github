@@ -26,8 +26,8 @@ results, bit-identical across amd64 and arm64.
 ## Libraries
 
 One map of walls, rough ground, a scout and a goal, drawn by each library in turn: as shapes,
-as hexes, as grids of every layout, as the cells of a spatial hash and as the entities of a
-world. Geometry is the base: hexagon, spatial and container build on it alone, and grid on it,
+as hexes, as grids of every layout, as the cells of a spatial hash and as the bullets the scout
+fires, entities of a world. Geometry is the base: hexagon, spatial and container build on it alone, and grid on it,
 hexagon and container; ecs builds on nothing.
 
 ### [geometry](https://github.com/gravitton/geometry)
@@ -97,7 +97,7 @@ snapshots.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The tiles of a map as entities, each with its cell: every tile coloured by the table Tables yields it in, the walls a query With wall returns, and the walls holding a pair of near and the scout, those within six cells of it" src="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
+  <img alt="The scout fires a fan of eleven bullets, entities of a position and a velocity, and the goal, in a table of its own with a goal tag too, drifts down: one query moves them all by their velocities every tick, and the bullets that reach a wall or the edge of the map are deleted in the range, one still flying after eleven ticks" src="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
 </picture>
 </a>
 </p>
