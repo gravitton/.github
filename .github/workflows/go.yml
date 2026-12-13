@@ -101,6 +101,15 @@ jobs:
       - name: Build
         run: go build -v ./...
 
+      - name: Generated
+        if: matrix.os == 'ubuntu-latest'
+        env:
+          GOWORK: 'off'
+        run: |
+          go generate ./...
+          stale=$(git status --porcelain)
+          [ -z "$stale" ] || { echo "$stale"; echo "::error::the repository differs from what go generate writes: a generated file is stale"; exit 1; }
+
       - name: Test
         run: go test -v -race ./...
 
