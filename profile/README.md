@@ -119,6 +119,7 @@ the numbers behind it.
 - [Fused multiply-add in Go: the same float bits on amd64 and arm64](https://gravitton.github.io/blog/posts/fused-multiply-add/)
 - [2D collision detection in Go: contacts, sweeps and raycasts](https://gravitton.github.io/blog/posts/collisions/)
 - [A spatial hash for broad-phase collision in Go](https://gravitton.github.io/blog/posts/spatial-hash/)
+- [Line of sight and field of view on hex grids in Go](https://gravitton.github.io/blog/posts/hex-line-of-sight/)
 
 ## Contributing
 
