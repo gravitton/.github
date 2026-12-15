@@ -30,12 +30,12 @@ as hexes, as grids of every layout, as the cells of a spatial hash and as the bu
 fires, entities of a world. Geometry is the base: hexagon, spatial and container build on it alone, and grid on it,
 hexagon and container; ecs builds on nothing.
 
-### [geometry](https://github.com/gravitton/geometry)
+### [geometry](https://github.com/gravitton/geometry#readme)
 
 Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.
 
 <p align="center">
-<a href="https://github.com/gravitton/geometry">
+<a href="https://github.com/gravitton/geometry#readme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-light.svg">
@@ -44,12 +44,12 @@ Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and
 </a>
 </p>
 
-### [hexagon](https://github.com/gravitton/hexagon)
+### [hexagon](https://github.com/gravitton/hexagon#readme)
 
 Hexagonal grid math: coordinates, ranges, lines and field of view.
 
 <p align="center">
-<a href="https://github.com/gravitton/hexagon">
+<a href="https://github.com/gravitton/hexagon#readme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-light.svg">
@@ -58,12 +58,12 @@ Hexagonal grid math: coordinates, ranges, lines and field of view.
 </a>
 </p>
 
-### [grid](https://github.com/gravitton/grid)
+### [grid](https://github.com/gravitton/grid#readme)
 
 Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
 
 <p align="center">
-<a href="https://github.com/gravitton/grid">
+<a href="https://github.com/gravitton/grid#readme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-light.svg">
@@ -72,13 +72,13 @@ Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfindi
 </a>
 </p>
 
-### [spatial](https://github.com/gravitton/spatial)
+### [spatial](https://github.com/gravitton/spatial#readme)
 
 Generic broad-phase spatial indexes: spatial hashes, flat or wrapped, with box, point and cast
 queries and touching pairs.
 
 <p align="center">
-<a href="https://github.com/gravitton/spatial">
+<a href="https://github.com/gravitton/spatial#readme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
@@ -87,13 +87,13 @@ queries and touching pairs.
 </a>
 </p>
 
-### [ecs](https://github.com/gravitton/ecs)
+### [ecs](https://github.com/gravitton/ecs#readme)
 
 Archetype entity component system: typed component columns, queries, relationships, batches and
 snapshots.
 
 <p align="center">
-<a href="https://github.com/gravitton/ecs">
+<a href="https://github.com/gravitton/ecs#readme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
@@ -104,22 +104,22 @@ snapshots.
 
 ### Supporting libraries
 
-- [container](https://github.com/gravitton/container): generic containers the standard library leaves out.
-- [assert](https://github.com/gravitton/assert): generic, strict test assertions with readable failures.
-- [errors](https://github.com/gravitton/errors): a drop-in superset of the standard errors: fields, causes, stack traces and a concurrent-safe multi-error.
+- [container](https://github.com/gravitton/container#readme): generic containers the standard library leaves out.
+- [assert](https://github.com/gravitton/assert#readme): generic, strict test assertions with readable failures.
+- [errors](https://github.com/gravitton/errors#readme): a drop-in superset of the standard errors: fields, causes, stack traces and a concurrent-safe multi-error.
 
 ## Blog
 
 Each post on the [blog][link-blog] takes one decision from these libraries and shows the code and
 the numbers behind it.
 
-- [Go libraries for 2D games: geometry, hexagon and grid](https://gravitton.github.io/blog/posts/gravitton-libraries/)
-- [What generics over number types cost in Go](https://gravitton.github.io/blog/posts/generic-numbers/)
-- [Closed boundaries within a tolerance in a Go geometry library](https://gravitton.github.io/blog/posts/closed-boundaries/)
-- [Fused multiply-add in Go: the same float bits on amd64 and arm64](https://gravitton.github.io/blog/posts/fused-multiply-add/)
-- [2D collision detection in Go: contacts, sweeps and raycasts](https://gravitton.github.io/blog/posts/collisions/)
-- [A spatial hash for broad-phase collision in Go](https://gravitton.github.io/blog/posts/spatial-hash/)
-- [Line of sight and field of view on hex grids in Go](https://gravitton.github.io/blog/posts/hex-line-of-sight/)
+- [What a 2D game needs in Go](https://gravitton.github.io/blog/posts/gravitton-libraries/)
+- [Generics over number types in Go](https://gravitton.github.io/blog/posts/generic-numbers/)
+- [Closed boundaries in Go](https://gravitton.github.io/blog/posts/closed-boundaries/)
+- [Fused multiply-add in Go](https://gravitton.github.io/blog/posts/fused-multiply-add/)
+- [2D collision detection in Go](https://gravitton.github.io/blog/posts/collisions/)
+- [Spatial hash in Go](https://gravitton.github.io/blog/posts/spatial-hash/)
+- [Line of sight on hex grids in Go](https://gravitton.github.io/blog/posts/hex-line-of-sight/)
 
 ## Contributing
 
