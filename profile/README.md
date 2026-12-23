@@ -25,7 +25,7 @@ Go libraries and a 2D engine for game development
 Built on the libraries below: on geometry, container and errors, and used with grid, spatial and ecs
 where a game needs them.
 
-- [engine](https://github.com/gravitton/engine#readme): 2D game engine above a replaceable driver: fixed-step scenes, sprites, sound and user interface, with replays, rewind and saves. Its examples [play in the browser](https://gravitton.github.io/engine/).
+- [engine](https://github.com/gravitton/engine#readme): 2D game engine with swappable drivers, deterministic replays and rewind. Its examples [play in the browser](https://gravitton.github.io/engine/).
 
 ## Libraries
 
