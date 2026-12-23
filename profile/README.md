@@ -14,7 +14,7 @@
 [![Software License][ico-license]][link-license]
 [![Blog][ico-blog]][link-blog]
 
-Go libraries for game development
+Go libraries and a 2D engine for game development
 
 <hr>
 
@@ -84,6 +84,12 @@ container; ecs builds on nothing.
 - [assert](https://github.com/gravitton/assert#readme): generic, strict test assertions with readable failures.
 - [errors](https://github.com/gravitton/errors#readme): a drop-in superset of the standard errors: fields, causes, stack traces and a concurrent-safe multi-error.
 
+## Engine
+
+Built on geometry, container and errors, and used with grid, spatial and ecs where a game needs them.
+
+- [engine](https://github.com/gravitton/engine#readme): 2D game engine above a replaceable driver: fixed-step scenes, sprites, sound and user interface, with replays, rewind and saves. Its examples [play in the browser](https://gravitton.github.io/engine/).
+
 ## Blog
 
 Each post on the [blog][link-blog] takes one decision from these libraries and shows the code and
@@ -96,16 +102,17 @@ the numbers behind it.
 - [2D collision detection in Go](https://gravitton.github.io/blog/posts/collisions/)
 - [Spatial hash in Go](https://gravitton.github.io/blog/posts/spatial-hash/)
 - [Line of sight on hex grids in Go](https://gravitton.github.io/blog/posts/hex-line-of-sight/)
+- [Hexagonal grids in Go](https://gravitton.github.io/blog/posts/hexagonal-grids/)
 
 ## Contributing
 
-Bug reports and proposals are welcome in each library's issues. Please see
+Bug reports and proposals are welcome in each repository's issues. Please see
 [Contributing][link-contributing] before opening a pull request, and [Security][link-security]
 to report a vulnerability.
 
 ## License
 
-Every library is released under the MIT License, in the `LICENSE.md` of its repository.
+Every library and the engine are released under the MIT License, in the `LICENSE.md` of each repository.
 
 
 [ico-stars]:                https://img.shields.io/github/stars/gravitton?style=flat-square&color=e8883a
