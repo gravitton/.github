@@ -25,82 +25,58 @@ results, bit-identical across amd64 and arm64.
 
 ## Libraries
 
-One map of walls, rough ground, a scout and a goal, drawn by each library in turn: as shapes,
-as hexes, as grids of every layout, as the cells of a spatial hash and as the bullets the scout
-fires, entities of a world. Geometry is the base: hexagon, spatial and container build on it alone, and grid on it,
-hexagon and container; ecs builds on nothing.
+Geometry is the base: hexagon, spatial and container build on it alone, and grid on it, hexagon and
+container; ecs builds on nothing.
 
-### [geometry](https://github.com/gravitton/geometry#readme)
+- [geometry](https://github.com/gravitton/geometry#readme): generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.
 
-Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.
+  <a href="https://github.com/gravitton/geometry#readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-light.svg">
+    <img alt="Shapes of every kind on grid paper, crowded around a hexagon and fading outward, with three rays that leave every other corner of the hexagon and reflect off the shapes they hit, each ray dimmer after every hit until it stops at the ninth, and the shapes tinted blue by the ray that hits them" src="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-light.svg">
+  </picture>
+  </a>
 
-<p align="center">
-<a href="https://github.com/gravitton/geometry#readme">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The map drawn with geometry: the scout's view cast by rays that stop at the walls, with one ray reflected until it reaches the goal, the scout swept toward the goal until it hits a wall, and a Bezier route to the goal, checked against the wall edges" src="https://raw.githubusercontent.com/gravitton/geometry/refs/heads/main/docs/images/hero-light.svg">
-</picture>
-</a>
-</p>
+- [hexagon](https://github.com/gravitton/hexagon#readme): hexagonal grid math: coordinates, ranges, lines and field of view.
 
-### [hexagon](https://github.com/gravitton/hexagon#readme)
+  <a href="https://github.com/gravitton/hexagon#readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-light.svg">
+    <img alt="A scout's field of view of radius 23 in hexes, ring by ring, fading outward, with dark gaps where the walls hide the hexes behind them, and the goal at the edge of sight" src="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-light.svg">
+  </picture>
+  </a>
 
-Hexagonal grid math: coordinates, ranges, lines and field of view.
+- [grid](https://github.com/gravitton/grid#readme): generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
 
-<p align="center">
-<a href="https://github.com/gravitton/hexagon#readme">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The map in hexes: the scout's field of view, its line to the goal, hidden behind a wall, and its field of view in a sector toward the goal" src="https://raw.githubusercontent.com/gravitton/hexagon/refs/heads/main/docs/images/hero-light.svg">
-</picture>
-</a>
-</p>
+  <a href="https://github.com/gravitton/grid#readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-light.svg">
+    <img alt="The cost of every cell of a square grid from a start, in bands that bend around the walls and fade outward, and the cheapest path from the start to the goal" src="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-light.svg">
+  </picture>
+  </a>
 
-### [grid](https://github.com/gravitton/grid#readme)
+- [spatial](https://github.com/gravitton/spatial#readme): generic broad-phase spatial indexes: spatial hashes, flat or wrapped, with box, point and cast queries and touching pairs.
 
-Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
+  <a href="https://github.com/gravitton/spatial#readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
+    <img alt="620 bodies over the cells of a spatial hash, a cell stronger the more bodies it holds, and a segment across them with the 20 keys QuerySegment yields for it, over the cells it walks" src="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
+  </picture>
+  </a>
 
-<p align="center">
-<a href="https://github.com/gravitton/grid#readme">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The map on a rectangular, an isometric and a pointy-top grid: on each the scout's field of view and its cheapest path to the goal around the rough ground" src="https://raw.githubusercontent.com/gravitton/grid/refs/heads/main/docs/images/hero-light.svg">
-</picture>
-</a>
-</p>
+- [ecs](https://github.com/gravitton/ecs#readme): archetype entity component system: typed component columns, queries, relationships, batches and snapshots.
 
-### [spatial](https://github.com/gravitton/spatial#readme)
-
-Generic broad-phase spatial indexes: spatial hashes, flat or wrapped, with box, point and cast
-queries and touching pairs.
-
-<p align="center">
-<a href="https://github.com/gravitton/spatial#readme">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The map over the cells of a spatial hash: the keys QueryBox returns for the scout's view of radius 6, the keys QuerySegment returns for the line to the goal, and the pairs of keys that touch" src="https://raw.githubusercontent.com/gravitton/spatial/refs/heads/main/docs/images/hero-light.svg">
-</picture>
-</a>
-</p>
-
-### [ecs](https://github.com/gravitton/ecs#readme)
-
-Archetype entity component system: typed component columns, queries, relationships, batches and
-snapshots.
-
-<p align="center">
-<a href="https://github.com/gravitton/ecs#readme">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
-  <img alt="The scout fires a fan of eleven bullets, entities of a position and a velocity, and the goal, in a table of its own with a goal tag too, drifts down: one query moves them all by their velocities every tick, and the bullets that reach a wall or the edge of the map are deleted in the range, one still flying after eleven ticks" src="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
-</picture>
-</a>
-</p>
+  <a href="https://github.com/gravitton/ecs#readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
+    <img alt="A spiral of 1000 entities orbiting a mass, each with the trail of its last ticks, moved by one query over two tables, the entities with a tag of their own in blue" src="https://raw.githubusercontent.com/gravitton/ecs/refs/heads/main/docs/images/hero-light.svg">
+  </picture>
+  </a>
 
 ### Supporting libraries
 
