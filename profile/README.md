@@ -20,10 +20,17 @@ Go libraries and a 2D engine for game development
 
 </div>
 
-Generic, allocation-conscious and tested to 100% coverage, with cross-platform deterministic
-results, bit-identical across amd64 and arm64.
+## Engine
+
+Built on the libraries below: on geometry, container and errors, and used with grid, spatial and ecs
+where a game needs them.
+
+- [engine](https://github.com/gravitton/engine#readme): 2D game engine above a replaceable driver: fixed-step scenes, sprites, sound and user interface, with replays, rewind and saves. Its examples [play in the browser](https://gravitton.github.io/engine/).
 
 ## Libraries
+
+Generic, allocation-conscious and tested to 100% coverage, with cross-platform deterministic
+results, bit-identical across amd64 and arm64.
 
 Geometry is the base: hexagon, spatial and container build on it alone, and grid on it, hexagon and
 container; ecs builds on nothing.
@@ -83,12 +90,6 @@ container; ecs builds on nothing.
 - [container](https://github.com/gravitton/container#readme): generic containers the standard library leaves out.
 - [assert](https://github.com/gravitton/assert#readme): generic, strict test assertions with readable failures.
 - [errors](https://github.com/gravitton/errors#readme): a drop-in superset of the standard errors: fields, causes, stack traces and a concurrent-safe multi-error.
-
-## Engine
-
-Built on geometry, container and errors, and used with grid, spatial and ecs where a game needs them.
-
-- [engine](https://github.com/gravitton/engine#readme): 2D game engine above a replaceable driver: fixed-step scenes, sprites, sound and user interface, with replays, rewind and saves. Its examples [play in the browser](https://gravitton.github.io/engine/).
 
 ## Blog
 
